@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "Profile": "https://picsum.photos/seed/profile1/200/200",
+    "username": "pichit_dev",
+    "caption": "Long day, time to rest 😴",
+    "img": "https://picsum.photos/seed/post1/600/600"
+  },
+  {
+    "id": 2,
+    "Profile": "https://picsum.photos/seed/profile2/200/200",
+    "username": "nutchapa_sky",
+    "caption": "Blue sky makes everything better 💙",
+    "img": "https://picsum.photos/seed/post2/600/600"
+  },
+  {
+    "id": 3,
+    "Profile": "https://picsum.photos/seed/profile3/200/200",
+    "username": "somponge_story",
+    "caption": "A peaceful moment with nature 🌿",
+    "img": "https://picsum.photos/seed/post3/600/600"
+  },
+  {
+    "id": 4,
+    "Profile": "https://picsum.photos/seed/profile4/200/200",
+    "username": "dang_smile",
+    "caption": "Laugh louder, live happier 😄",
+    "img": "https://picsum.photos/seed/post4/600/600"
+  },
+  {
+    "id": 5,
+    "Profile": "https://picsum.photos/seed/profile5/200/200",
+    "username": "green_way",
+    "caption": "Sunset therapy never fails 🌄",
+    "img": "https://picsum.photos/seed/post5/600/600"
+  },
+  {
+    "id": 6,
+    "Profile": "https://picsum.photos/seed/profile6/200/200",
+    "username": "somsri_daily",
+    "caption": "Good vibes with good people 🤍",
+    "img": "https://picsum.photos/seed/post6/600/600"
+  },
+  {
+    "id": 7,
+    "Profile": "https://picsum.photos/seed/profile7/200/200",
+    "username": "ngam_chic",
+    "caption": "Confidence is my outfit today 💃",
+    "img": "https://picsum.photos/seed/post7/600/600"
+  },
+  {
+    "id": 8,
+    "Profile": "https://picsum.photos/seed/profile8/200/200",
+    "username": "pikachu_flash",
+    "caption": "Shining a little brighter today ⚡✨",
+    "img": "https://picsum.photos/seed/post8/600/600"
+  },
+  {
+    "id": 9,
+    "Profile": "https://picsum.photos/seed/profile9/200/200",
+    "username": "sommee_cool",
+    "caption": "Too chill to stress 😎",
+    "img": "https://picsum.photos/seed/post9/600/600"
+  },
+  {
+    "id": 10,
+    "Profile": "https://picsum.photos/seed/profile10/200/200",
+    "username": "paradise_girl",
+    "caption": "Lost in my own little world 🌴",
+    "img": "https://picsum.photos/seed/post10/600/600"
+  }
+]
